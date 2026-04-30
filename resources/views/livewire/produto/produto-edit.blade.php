@@ -17,7 +17,7 @@
         </div>
         
         <div class="col-md-12">
-            <label for="qtd_minima" class="form-label">Quantidade minima</label>
+            <label for="qtd_minima" class="form-label">Quantidade mínima</label>
             <input type="text" class="form-control" id="qtd_minima"
             wire:model='qtd_minima'>
         </div>
