@@ -27,21 +27,21 @@ class DatabaseSeeder extends Seeder
             'nome' => 'Martelo',
             'valor' => 50.90,
             'qtd_estoque' => 0,
-            'qtd_minimo' => 5
+            'qtd_minima' => 5
         ]);
 
         Produto::create([
             'nome' => 'Alicate',
             'valor' => 30,
             'qtd_estoque' => 0,
-            'qtd_minimo' => 3
+            'qtd_minima' => 3
         ]);
 
         Produto::create([
             'nome' => 'Furadeira',
             'valor' => 99.99,
             'qtd_estoque' => 0,
-            'qtd_minimo' => 8
+            'qtd_minima' => 8
         ]);
     }
 }
