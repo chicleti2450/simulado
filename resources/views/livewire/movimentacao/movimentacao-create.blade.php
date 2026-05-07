@@ -42,7 +42,7 @@
                                 <label class="form-label">Tipo</label>
                                 <select class="form-select" wire:model='tipo'>
                                     <option value="entrada">Entrada</option>
-                                    <option value="saida">Saíde</option>
+                                    <option value="saida">Saída</option>
                                 </select>
                             </div>
                         </div>
