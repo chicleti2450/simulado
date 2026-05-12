@@ -18,12 +18,12 @@ class Movimentacao extends Model
         'user_id'
     ];
 
-    public function Produto(): BelongsTo
+    public function produto(): BelongsTo
     {
         return $this->belongsTo(Produto::class);
     }
 
-        public function User(): BelongsTo
+        public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
     }

@@ -21,8 +21,9 @@ class MovimentacaoIndex extends Component
 
     public function render()
     {
-        $movimentacaos = Movimentacao::where('produto_id', 'like', '%' .$this->search. '%')->get();
+        $movimentacoes = Movimentacao::where('produto_id', 'like', '%' .$this->search. '%')->get(); //pesquisar
+        $movimentacoes = Movimentacao::orderby('data_movimentacao', 'desc')->get(); //ordenar em ordem descrescente
 
-        return view('livewire.movimentacao.movimentacao-index', compact('movimentacaos')); //colocar todos os atributos
+        return view('livewire.movimentacao.movimentacao-index', compact('movimentacoes')); //colocar todos os atributos
     }
 }
